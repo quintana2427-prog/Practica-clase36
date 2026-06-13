@@ -1,108 +1,108 @@
 BITÁCORA DE TERMINAL - CLASE 36
 Código abierto, soberanía tecnológica y primeros pasos en terminal
 
-Nombre del estudiante:
-Fecha:
-Clase:
-Entorno usado:
+Nombre del estudiante: Luis Quintana Avila 
+Fecha: 13/06/2026
+Clase: 36
+Entorno usado: git hub - Git Bash 
 
 1. ¿Qué es un sistema operativo?
-Respuesta:
+Respuesta: Es el software que administra los recursos del computador y permite usar los programas.
 
 2. ¿Qué es el código abierto?
-Respuesta:
+Respuesta: Es un software cuyo código puede ser visto, modificado y compartido por cualquier persona.
 
 3. ¿Qué significa soberanía tecnológica?
-Respuesta:
+Respuesta:Es la capacidad de controlar y decidir sobre la tecnología que usamos.
 
 4. ¿Qué es Linux?
-Respuesta:
+Respuesta: Es un sistema operativo libre y de código abierto.
 
 5. ¿Qué es Debian?
-Respuesta:
+Respuesta: Es una distribución de Linux conocida por ser estable y segura.
 
 6. ¿Qué es un servidor?
-Respuesta:
+Respuesta: Es un equipo o programa que ofrece servicios o recursos a otros computadores.
 
 7. ¿Qué es una terminal?
-Respuesta:
+Respuesta: Es una interfaz donde se escriben comandos para controlar el sistema operativo.
 
 8. Comandos ejecutados y resultado observado:
 
 Comando: whoami
-Resultado:
+Resultado: Mostró el usuario actual del sistema.
 
 Comando: hostname
-Resultado:
+Resultado: Mostró el nombre del equipo.
 
 Comando: date
-Resultado:
+Resultado: Mostró la fecha y hora del sistema.
 
 Comando: pwd
-Resultado:
+Resultado: Mostró la ruta de la carpeta actual.
 
 Comando: ls
-Resultado:
+Resultado: Listó los archivos y carpetas de la ubicación actual.
 
 Comando: ls -la
-Resultado:
+Resultado: Mostró todos los archivos, incluidos los ocultos, con detalles.
 
 Comando: mkdir practica-linux
-Resultado:
+Resultado: Creó una carpeta llamada “practica-linux”.
 
 Comando: cd practica-linux
-Resultado:
+Resultado: Entró a la carpeta “practica-linux”.
 
 Comando: touch notas.txt
-Resultado:
+Resultado: Creó un archivo vacío llamado “notas.txt”.
 
 Comando: echo "Mi primera practica en terminal Debian" > notas.txt
-Resultado:
+Resultado: Escribió el texto dentro del archivo “notas.txt”.
 
 Comando: cat notas.txt
-Resultado:
+Resultado: Mostró el contenido del archivo.
 
 Comando: cp notas.txt copia-notas.txt
-Resultado:
+Resultado: Copió el archivo con otro nombre.
 
 Comando: mv copia-notas.txt notas-renombradas.txt
-Resultado:
+Resultado: Cambió el nombre del archivo copiado.
 
 Comando: mkdir respaldo
-Resultado:
+Resultado: Creó una carpeta llamada “respaldo”.
 
 Comando: mv notas-renombradas.txt respaldo/
-Resultado:
+Resultado: Movió el archivo a la carpeta “respaldo”.
 
 Comando: df -h
-Resultado:
+Resultado: Mostró el uso del espacio en disco en formato legible.
 
 Comando: free -h
-Resultado:
+Resultado: Mostró el uso de la memoria RAM en formato legible.
 
 Comando: uname -a
-Resultado:
+Resultado: Mostró información del sistema y del kernel.
 
 Comando: history
-Resultado:
+Resultado: Mostró el historial de comandos ejecutados.
 
 Comando: ip a
-Resultado:
+Resultado: Mostró la configuración de red y direcciones IP.
 
 Comando: top
-Resultado:
+Resultado: Mostró los procesos y el uso de recursos del sistema en tiempo real.
 
 9. ¿Qué comando me pareció más útil y por qué?
-Respuesta:
+Respuesta: El comando ls -la, porque permite ver todos los archivos y detalles importantes de una carpeta.
 
 10. ¿Qué aprendí sobre el uso responsable de la terminal?
-Respuesta:
+Respuesta: Aprendí que debo escribir los comandos con cuidado, revisar las rutas y evitar borrar o mover archivos importantes por error.
 
 11. ¿Qué información no debo publicar en capturas o evidencias?
-Respuesta:
+Respuesta: No debo publicar contraseñas, direcciones IP privadas, rutas personales, tokens ni información sensible del sistema.
 
 12. ¿Qué cuidados debo tener al trabajar en un servidor?
-Respuesta:
+Respuesta: Debo usar comandos con precaución, mantener la seguridad del acceso y no modificar archivos críticos sin autorización.
 
 13. ¿Cómo se relaciona la terminal con la soberanía tecnológica?
-Respuesta:
+Respuesta: La terminal permite controlar el sistema de forma directa y aprender a usar tecnologías libres sin depender de programas propietarios.

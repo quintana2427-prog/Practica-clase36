@@ -1,23 +1,23 @@
 CHECKLIST DE SEGURIDAD OPERATIVA - CLASE 36
 Código abierto, soberanía tecnológica y primeros pasos en terminal
 
-Nombre del estudiante:
-Fecha:
+Nombre del estudiante: Luis Quintana Avila 
+Fecha: 13/06/2026
 
-[ ] No compartí contraseñas.
-[ ] No publiqué capturas con IP, usuarios, tokens, claves o rutas sensibles.
-[ ] No ejecuté comandos que no entiendo.
-[ ] Verifiqué mi ubicación con pwd antes de crear o mover archivos.
-[ ] Revisé archivos y carpetas con ls antes de actuar.
-[ ] Usé cp solo para copiar archivos de práctica.
-[ ] Usé mv solo para mover o renombrar archivos de práctica.
-[ ] Revisé procesos con top sin modificar ni finalizar procesos.
-[ ] Revisé espacio en disco con df -h.
-[ ] Revisé memoria con free -h.
-[ ] No usé comandos de borrado.
-[ ] No usé sudo.
-[ ] No modifiqué configuraciones del servidor.
-[ ] No finalicé procesos.
-[ ] Registré los comandos principales en la bitácora.
-[ ] Comprendí que un servidor puede contener información sensible.
-[ ] Entiendo que la infraestructura debe manejarse con autorización y responsabilidad.
+[x] No compartí contraseñas.
+[x] No publiqué capturas con IP, usuarios, tokens, claves o rutas sensibles.
+[x] No ejecuté comandos que no entiendo.
+[x] Verifiqué mi ubicación con pwd antes de crear o mover archivos.
+[x] Revisé archivos y carpetas con ls antes de actuar.
+[x] Usé cp solo para copiar archivos de práctica.
+[x] Usé mv solo para mover o renombrar archivos de práctica.
+[x] Revisé procesos con top sin modificar ni finalizar procesos.
+[x] Revisé espacio en disco con df -h.
+[x] Revisé memoria con free -h.
+[x] No usé comandos de borrado.
+[x] No usé sudo.
+[x] No modifiqué configuraciones del servidor.
+[x] No finalicé procesos.
+[x] Registré los comandos principales en la bitácora.
+[x] Comprendí que un servidor puede contener información sensible.
+[x] Entiendo que la infraestructura debe manejarse con autorización y responsabilidad.
